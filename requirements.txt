@@ -1,0 +1,5 @@
+gradio
+spacy
+scikit-learn
+sentence-transformers
+numpy
